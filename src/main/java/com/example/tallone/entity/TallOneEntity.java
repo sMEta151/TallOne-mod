@@ -102,7 +102,7 @@ public class TallOneEntity extends Monster {
         }
     }
 
-    private void playAmbientSound() {
+    private void playTallOneSound(); {
         this.level().playSound(null, this.blockPosition(),
                 SoundEvents.WARDEN_HEARTBEAT, SoundSource.HOSTILE, 2.0f, 0.4f);
     }

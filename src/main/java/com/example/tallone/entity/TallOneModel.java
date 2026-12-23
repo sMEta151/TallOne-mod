@@ -4,9 +4,11 @@ import com.example.tallone.TallOneMod;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.world.entity.monster.Monster;
+import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.Monster;
+import net.minecraft.world.entity.monster.Monster;
 
 public class TallOneModel extends HumanoidModel<TallOneEntity> {
     public static final ModelLayerLocation LAYER =
