@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:entity/humanoid",
+  "textures": { "layer0": "tallone:entity/tall_one" }
+}
